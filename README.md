@@ -1,77 +1,56 @@
-# 🧠 News Topic Classifier Using BERT
+# 🧠 News Topic Classification using BERT
 
-## 📌 Project Overview
-This project is a **News Topic Classification system** built using a transformer-based model (BERT: bert-base-uncased).  
-The model classifies news headlines into different categories using the AG News dataset.
+## 🚀 Overview
+This project is a Natural Language Processing (NLP) system that classifies news headlines into different categories using a pre-trained transformer model (BERT).
 
----
+The model is fine-tuned on the AG News dataset and can predict the topic of a news article in real time.
 
 ## 🎯 Objective
-Fine-tune a pre-trained BERT model to classify news articles into topic categories and evaluate performance using Accuracy and F1-score.
-
----
+To fine-tune a transformer-based model (BERT) for multi-class text classification and evaluate its performance using standard NLP metrics.
 
 ## 📊 Dataset
-- AG News Dataset (Hugging Face Datasets)
-- Contains 4 classes:
+- Dataset: AG News Dataset (Hugging Face)
+- Classes:
   - World
   - Sports
   - Business
   - Sci/Tech
 
----
-
-## ⚙️ Steps Performed
-- Loaded AG News dataset from Hugging Face
-- Tokenized text using BertTokenizer
-- Preprocessed dataset for training
-- Fine-tuned bert-base-uncased model using Transformers
-- Evaluated model using Accuracy and F1-score
-- Built a Gradio interface for live predictions
-
----
-
-## 🧠 Model Used
+## 🧠 Model
 - bert-base-uncased (Hugging Face Transformers)
-- Fine-tuned for multi-class classification
+- Fine-tuned for text classification task
 
----
+## ⚙️ Workflow
+- Load dataset from Hugging Face
+- Tokenize text using BERT tokenizer
+- Preprocess data for training
+- Fine-tune BERT model
+- Evaluate using Accuracy and F1-score
+- Deploy model using Gradio interface
 
 ## 📈 Evaluation Metrics
 - Accuracy
 - F1 Score (Weighted)
 
----
-
-## 🚀 Deployment
-The model is deployed using **Gradio** for real-time prediction of news categories.
-
----
-
-## 🛠️ Tech Stack
-- Python
+## 🛠 Tech Stack
+- Python 🐍
 - PyTorch
 - Hugging Face Transformers
 - Scikit-learn
 - Gradio
 
----
+## 🚀 Deployment
+The trained model is deployed using Gradio for real-time news topic prediction.
 
-## 📁 Project Structure
-
----
+## 📊 Results
+The model successfully classifies news articles into correct categories with strong performance using transfer learning.
 
 ## 👨‍💻 Author
-**Muhammad Abdullah**  
-Lahore Garrison University  
+Muhammad Abdullah  
+BSCS Student | AI & Machine Learning Enthusiast  
+GitHub: https://github.com/muhammadabdullah-devpk
 
----
-
-## 📌 Note
-This project demonstrates:
-- NLP using Transformer models
-- Transfer Learning & Fine-tuning
-- Text Classification
-- Model Deployment
-
----
+## ⭐ Future Improvements
+- Improve accuracy with larger transformer models (RoBERTa, DistilBERT)
+- Add multi-language support
+- Deploy as full web application (Flask / FastAPI)
